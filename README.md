@@ -1,2 +1,2 @@
-# name : Logeshwaran
+# name : LOGESHWARAN
 # department : ECE
