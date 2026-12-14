@@ -29,6 +29,8 @@ accuracy, phishing precision, and phishing recall when ground-truth labels exist
    streamlit run app.py
    ```
 
+link = https://my-ai-portfolio-byz4mabnvu2tsxpwvsewp3.streamlit.app/   
+
 The included `emails.csv` is loaded as a sample when no upload is selected. You
 can upload another CSV from the sidebar. The required columns are `sender`,
 `subject`, and `body`. `email_id`, `has_link`, and `label` are optional. Set
